@@ -6,11 +6,11 @@ The computer generates a secret number and the player tries to guess it within a
 
 ## Team members
 1. Name: KUNJAN KHATRI  Roll No.: 26CSU180
-   Repository link - 
+   Repository link - https://github.com/kunjan100/Project_NumberQuest
 3. Name: KHANAK JAIN  Roll No.: 26CSU205
-   Repository link -
+   Repository link - https://github.com/codewith-khanak
 5. Name: CHAHAK  Roll No.: 26CSU207
-   Repository link -
+   Repository link -https://github.com/chahakcreates/Project_Number_Quest.git
 
 ## Features
 - Main menu with Start Game, How to Play, and Exit
