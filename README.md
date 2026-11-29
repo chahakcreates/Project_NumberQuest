@@ -6,8 +6,11 @@ The computer generates a secret number and the player tries to guess it within a
 
 ## Team members
 1. Name: KUNJAN KHATRI  Roll No.: 26CSU180
-2. Name: KHANAK JAIN  Roll No.: 26CSU205
-3. Name: CHAHAK  Roll No.: 26CSU207
+   Repository link - 
+3. Name: KHANAK JAIN  Roll No.: 26CSU205
+   Repository link -
+5. Name: CHAHAK  Roll No.: 26CSU207
+   Repository link -
 
 ## Features
 - Main menu with Start Game, How to Play, and Exit
